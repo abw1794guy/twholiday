@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "行政院人事行政總處政府行政機關辦公日曆表",
-    "lastUpdated": "2026-03-16",
-    "updateNote": "實際以行政院公告為準。"
+    "lastUpdated": "2026-09-30",
+    "updateNote": "實際以行政院人事行政總處公告為準。2027 年（民國 116 年）已依人事行政總處 115.05.21 公告之辦公日曆表更新；全年放假 121 日、無補班；3 日以上連假計 9 個。2025 年 5 月立法院三讀通過《紀念日及節日實施條例》修正案（俗稱「4+1」）：新增教師節（9/28）、台灣光復節（10/25）等國定假日，行憲紀念日（12/25）放假，勞動節（5/1）改為全國放假。"
   },
   "year_meta": {
     "2023": {
@@ -38,12 +38,12 @@
       "note": "2026 年資料依行政院人事行政總處官方公告。"
     },
     "2027": {
-      "status": "predicted",
-      "announcement": "行政院人事行政總處尚未正式公告 2027 年（民國 116 年）政府行政機關辦公日曆表",
+      "status": "official",
+      "announcement": "行政院人事行政總處已正式公告（院授人培字第1153026132號函，115.05.21）",
       "longestHolidayName": "春節",
-      "longestHolidayDays": 9,
+      "longestHolidayDays": 7,
       "bestTrickLeaveDays": 0,
-      "note": "2027 年為預估版，實際以行政院公告為準。"
+      "note": "2027 年資料依行政院人事行政總處官方辦公日曆表；全年放假 121 日、無補班。"
     },
     "2028": {
       "status": "predicted",
@@ -567,7 +567,7 @@
         "days": 1,
         "isSingleDay": true,
         "makeUpWorkNote": "2025/1/1 元旦，無連假",
-        "best_leave_plan": "可請假前後天延長假期",
+        "best_leave_plan": "請 2 天休 5 天：請 12/30~12/31，休 12/28~1/1",
         "travel_suggestions": [
           "台北 101 跨年煙火",
           "礁溪溫泉新年泡湯",
@@ -599,7 +599,7 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "2/28 紀念日，連休 3 天",
-        "best_leave_plan": "請參考行事曆",
+        "best_leave_plan": "請 4 天休 9 天：請 2/24~2/27，休 2/22~3/2",
         "travel_suggestions": [
           "阿里山櫻花季",
           "小琉球浮潛",
@@ -615,7 +615,7 @@
         "days": 4,
         "isSingleDay": false,
         "makeUpWorkNote": "清明連假共 4 天",
-        "best_leave_plan": "免請假：連休 4 天",
+        "best_leave_plan": "請 3 天休 9 天：請 3/31~4/2，休 3/29~4/6",
         "travel_suggestions": [
           "日本賞櫻",
           "荷蘭庫肯霍夫鬱金香",
@@ -630,8 +630,8 @@
         "dateEnd": "2025-05-01",
         "days": 1,
         "isSingleDay": true,
-        "makeUpWorkNote": "5/1 勞動節，無連假（僅適用勞工）",
-        "best_leave_plan": "可請假前後天延長假期",
+        "makeUpWorkNote": "5/1 勞動節（全國放假），無連假",
+        "best_leave_plan": "請 1 天休 4 天：請 5/2，休 5/1~5/4",
         "travel_suggestions": [
           "東南亞輕旅",
           "韓國首爾玫瑰花節",
@@ -647,11 +647,27 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "端午節，連休 3 天",
-        "best_leave_plan": "請參考行事曆",
+        "best_leave_plan": "請 4 天休 9 天：請 5/26~5/29，休 5/24~6/1",
         "travel_suggestions": [
           "澎湖藍洞浮潛",
           "綠島夜光浮游生物",
           "沖繩夏日海島"
+        ]
+      },
+      {
+        "id": "teachers-day-2025",
+        "name": "教師節",
+        "nameEn": "Teachers' Day",
+        "dateStart": "2025-09-27",
+        "dateEnd": "2025-09-29",
+        "days": 3,
+        "isSingleDay": false,
+        "makeUpWorkNote": "9/28 教師節國定假日；逢週日補假至週一，逢週六則週五補假（依條例）。",
+        "best_leave_plan": "請 4 天休 10 天：請 9/30~10/3，休 9/27~10/6",
+        "travel_suggestions": [
+          "教師節感恩活動、校園開放日",
+          "國內短程輕旅行",
+          "博物館、美術館一日遊"
         ]
       },
       {
@@ -663,7 +679,7 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "中秋節，連休 3 天",
-        "best_leave_plan": "請參考行事曆",
+        "best_leave_plan": "請 3 天休 9 天：請 10/7~10/9，休 10/4~10/12",
         "travel_suggestions": [
           "北海道大雪山楓葉",
           "阿里山賞月",
@@ -679,11 +695,27 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "國慶日，連休 3 天",
-        "best_leave_plan": "請參考行事曆",
+        "best_leave_plan": "請 3 天休 9 天：請 10/7~10/9，休 10/4~10/12",
         "travel_suggestions": [
           "台北國慶煙火",
           "日本關西楓葉",
           "韓國雪嶽山楓葉"
+        ]
+      },
+      {
+        "id": "retrocession-2025",
+        "name": "台灣光復節",
+        "nameEn": "Taiwan Retrocession Day",
+        "dateStart": "2025-10-24",
+        "dateEnd": "2025-10-26",
+        "days": 3,
+        "isSingleDay": false,
+        "makeUpWorkNote": "10/25 台灣光復節國定假日；若逢例假日，依規定補假。",
+        "best_leave_plan": "請 4 天休 9 天：請 10/20~10/23，休 10/18~10/26",
+        "travel_suggestions": [
+          "北部紅葉步道、陽明山秋景",
+          "金門、馬祖歷史文化之旅",
+          "台北故宮、知性歷史行程"
         ]
       },
       {
@@ -713,7 +745,7 @@
         "days": 1,
         "isSingleDay": true,
         "makeUpWorkNote": "2026/1/1 元旦，無連假",
-        "best_leave_plan": "可請假前後天延長假期",
+        "best_leave_plan": "請 1 天休 4 天：請 1/2，休 1/1~1/4",
         "travel_suggestions": [
           "台北 101 跨年煙火",
           "礁溪溫泉新年泡湯",
@@ -745,7 +777,7 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "2/28 紀念日，連休 3 天",
-        "best_leave_plan": "請 4 天休 16 天：請 2/23~2/26，連春節休到 3/1",
+        "best_leave_plan": "請 4 天休 16 天：請 2/23~2/26，休 2/14~3/1",
         "travel_suggestions": [
           "阿里山櫻花季",
           "小琉球浮潛",
@@ -761,7 +793,7 @@
         "days": 4,
         "isSingleDay": false,
         "makeUpWorkNote": "清明連假共 4 天",
-        "best_leave_plan": "請 4 天休 9 天：請 3/30~4/2，休 3/28~4/6",
+        "best_leave_plan": "請 4 天休 10 天：請 4/7~4/10，休 4/3~4/12",
         "travel_suggestions": [
           "日本賞櫻",
           "荷蘭庫肯霍夫鬱金香",
@@ -776,8 +808,8 @@
         "dateEnd": "2026-05-03",
         "days": 3,
         "isSingleDay": false,
-        "makeUpWorkNote": "5/1 勞動節，連休 3 天（僅適用勞工）",
-        "best_leave_plan": "請參考行事曆",
+        "makeUpWorkNote": "5/1 勞動節（全國放假），連休 3 天",
+        "best_leave_plan": "免請假：連休 3 天",
         "travel_suggestions": [
           "東南亞輕旅",
           "韓國首爾玫瑰花節",
@@ -802,14 +834,14 @@
       },
       {
         "id": "mid-autumn-2026",
-        "name": "中秋節",
-        "nameEn": "Mid-Autumn Festival",
+        "name": "中秋節／教師節",
+        "nameEn": "Mid-Autumn Festival & Teachers' Day",
         "dateStart": "2026-09-25",
-        "dateEnd": "2026-09-27",
-        "days": 3,
+        "dateEnd": "2026-09-28",
+        "days": 4,
         "isSingleDay": false,
-        "makeUpWorkNote": "中秋節，連休 3 天",
-        "best_leave_plan": "請 4 天休 9 天：請 9/21~9/24，休 9/19~9/27",
+        "makeUpWorkNote": "中秋節與 9/28 教師節連休共 4 天；教師節逢週一與中秋連假銜接（依《紀念日及節日實施條例》）。",
+        "best_leave_plan": "請 4 天休 10 天：請 9/29~10/2，休 9/25~10/4",
         "travel_suggestions": [
           "北海道大雪山楓葉",
           "阿里山賞月",
@@ -833,6 +865,22 @@
         ]
       },
       {
+        "id": "retrocession-2026",
+        "name": "台灣光復節",
+        "nameEn": "Taiwan Retrocession Day",
+        "dateStart": "2026-10-24",
+        "dateEnd": "2026-10-26",
+        "days": 3,
+        "isSingleDay": false,
+        "makeUpWorkNote": "10/25 台灣光復節國定假日；若逢例假日，依規定補假。",
+        "best_leave_plan": "請 4 天休 9 天：請 10/27~10/30，休 10/24~11/1",
+        "travel_suggestions": [
+          "北部紅葉步道、陽明山秋景",
+          "金門、馬祖歷史文化之旅",
+          "台北故宮、知性歷史行程"
+        ]
+      },
+      {
         "id": "constitution-2026",
         "name": "行憲紀念日",
         "nameEn": "Constitution Day",
@@ -841,7 +889,7 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "12/25（五）行憲紀念日，連同週末共 3 天",
-        "best_leave_plan": "免請假：12/25（五）~12/27（日）連休 3 天",
+        "best_leave_plan": "請 4 天休 10 天：請 12/28~12/31，休 12/25~1/3",
         "travel_suggestions": [
           "歐洲聖誕市集",
           "日本東京跨年準備",
@@ -858,8 +906,8 @@
         "dateEnd": "2027-01-03",
         "days": 3,
         "isSingleDay": false,
-        "makeUpWorkNote": "2027/1/1 元旦，連休 3 天",
-        "best_leave_plan": "請 5 天休 10 天：請 1/4~1/8，休 1/1~1/10",
+        "makeUpWorkNote": "1/1（五）元旦，連休 3 天（無補班）",
+        "best_leave_plan": "請 4 天休 10 天：請 12/28~12/31，休 12/25~1/3",
         "travel_suggestions": [
           "台北 101 跨年煙火",
           "礁溪溫泉新年泡湯",
@@ -874,7 +922,7 @@
         "dateEnd": "2027-02-10",
         "days": 7,
         "isSingleDay": false,
-        "makeUpWorkNote": "農曆春節連休 7 天",
+        "makeUpWorkNote": "除夕及春節連假 2/4～2/10 共 7 天；初一、初二（2/6～2/7）逢例假，於 2/9～2/10 補假（無補班）",
         "best_leave_plan": "請 2 天休 11 天：請 2/11~2/12，休 2/4~2/14",
         "travel_suggestions": [
           "日本北海道雪祭",
@@ -890,7 +938,7 @@
         "dateEnd": "2027-03-01",
         "days": 3,
         "isSingleDay": false,
-        "makeUpWorkNote": "2/28 紀念日，連休 3 天",
+        "makeUpWorkNote": "2/28（日）和平紀念日，補假 3/1（一），連休 3 天",
         "best_leave_plan": "請 4 天休 9 天：請 3/2~3/5，休 2/27~3/7",
         "travel_suggestions": [
           "阿里山櫻花季",
@@ -902,12 +950,12 @@
         "id": "qingming-2027",
         "name": "兒童節／清明節",
         "nameEn": "Children's Day & Qingming",
-        "dateStart": "2027-04-02",
-        "dateEnd": "2027-04-05",
+        "dateStart": "2027-04-03",
+        "dateEnd": "2027-04-06",
         "days": 4,
         "isSingleDay": false,
-        "makeUpWorkNote": "清明連假共 4 天",
-        "best_leave_plan": "請 4 天休 10 天：請 4/6~4/9，休 4/2~4/11",
+        "makeUpWorkNote": "4/4（日）兒童節補假至 4/6（二）；4/5（一）清明節，連休 4 天（4/3～4/6）",
+        "best_leave_plan": "請 3 天休 9 天：請 4/7~4/9，休 4/3~4/11",
         "travel_suggestions": [
           "日本賞櫻",
           "荷蘭庫肯霍夫鬱金香",
@@ -922,7 +970,7 @@
         "dateEnd": "2027-05-02",
         "days": 3,
         "isSingleDay": false,
-        "makeUpWorkNote": "5/1 勞動節，連休 3 天（僅適用勞工）",
+        "makeUpWorkNote": "5/1（六）勞動節，補假 4/30（五），連休 3 天",
         "best_leave_plan": "免請假：連休 3 天",
         "travel_suggestions": [
           "東南亞輕旅",
@@ -938,7 +986,7 @@
         "dateEnd": "2027-06-09",
         "days": 1,
         "isSingleDay": true,
-        "makeUpWorkNote": "端午節，無連假",
+        "makeUpWorkNote": "6/9（三）端午節，單日放假、無連假",
         "best_leave_plan": "請 2 天休 5 天：請 6/7~6/8，休 6/5~6/9",
         "travel_suggestions": [
           "澎湖藍洞浮潛",
@@ -954,12 +1002,28 @@
         "dateEnd": "2027-09-15",
         "days": 1,
         "isSingleDay": true,
-        "makeUpWorkNote": "中秋節，無連假",
+        "makeUpWorkNote": "9/15（三）中秋節，單日放假、無連假",
         "best_leave_plan": "請 2 天休 5 天：請 9/13~9/14，休 9/11~9/15",
         "travel_suggestions": [
           "北海道大雪山楓葉",
           "阿里山賞月",
           "加拿大楓葉季"
+        ]
+      },
+      {
+        "id": "teachers-day-2027",
+        "name": "教師節",
+        "nameEn": "Teachers' Day",
+        "dateStart": "2027-09-28",
+        "dateEnd": "2027-09-28",
+        "days": 1,
+        "isSingleDay": true,
+        "makeUpWorkNote": "9/28（二）教師節／孔子誕辰紀念日，單日放假、無連假",
+        "best_leave_plan": "請 1 天休 4 天：請 9/27，休 9/25~9/28",
+        "travel_suggestions": [
+          "教師節感恩活動、校園開放日",
+          "國內短程輕旅行",
+          "博物館、美術館一日遊"
         ]
       },
       {
@@ -970,7 +1034,7 @@
         "dateEnd": "2027-10-11",
         "days": 3,
         "isSingleDay": false,
-        "makeUpWorkNote": "國慶日，連休 3 天",
+        "makeUpWorkNote": "10/10（日）國慶日，補假 10/11（一），連休 3 天",
         "best_leave_plan": "請 4 天休 9 天：請 10/12~10/15，休 10/9~10/17",
         "travel_suggestions": [
           "台北國慶煙火",
@@ -979,15 +1043,31 @@
         ]
       },
       {
+        "id": "retrocession-2027",
+        "name": "台灣光復節",
+        "nameEn": "Taiwan Retrocession Day",
+        "dateStart": "2027-10-23",
+        "dateEnd": "2027-10-25",
+        "days": 3,
+        "isSingleDay": false,
+        "makeUpWorkNote": "10/25（一）臺灣光復暨金門古寧頭大捷紀念日，連休 3 天（10/23～10/25）",
+        "best_leave_plan": "請 4 天休 9 天：請 10/26~10/29，休 10/23~10/31",
+        "travel_suggestions": [
+          "北部紅葉步道、陽明山秋景",
+          "金門、馬祖歷史文化之旅",
+          "台北故宮、知性歷史行程"
+        ]
+      },
+      {
         "id": "constitution-2027",
         "name": "行憲紀念日",
         "nameEn": "Constitution Day",
-        "dateStart": "2027-12-25",
-        "dateEnd": "2027-12-27",
+        "dateStart": "2027-12-24",
+        "dateEnd": "2027-12-26",
         "days": 3,
         "isSingleDay": false,
-        "makeUpWorkNote": "12/25（六）行憲紀念日，補假 12/27（一），連休 3 天",
-        "best_leave_plan": "免請假：12/25（六）~12/27（一）連休 3 天",
+        "makeUpWorkNote": "12/25（六）行憲紀念日，補假 12/24（五），連休 3 天",
+        "best_leave_plan": "請 4 天休 10 天：請 12/27~12/30，休 12/24~1/2",
         "travel_suggestions": [
           "歐洲聖誕市集",
           "日本東京跨年準備",
@@ -1004,8 +1084,8 @@
         "dateEnd": "2028-01-02",
         "days": 3,
         "isSingleDay": false,
-        "makeUpWorkNote": "2028/1/1 元旦，連休 3 天",
-        "best_leave_plan": "請 5 天休 10 天：請 1/3~1/5、1/8~1/9，休 12/31~1/9",
+        "makeUpWorkNote": "2028/1/1（六）元旦，於 2027/12/31（五）補假，連休 3 天",
+        "best_leave_plan": "請 4 天休 10 天：請 12/27~12/30，休 12/24~1/2",
         "travel_suggestions": [
           "台北 101 跨年煙火",
           "礁溪溫泉新年泡湯",
@@ -1068,7 +1148,7 @@
         "dateEnd": "2028-05-01",
         "days": 3,
         "isSingleDay": false,
-        "makeUpWorkNote": "5/1 勞動節，連休 3 天（僅適用勞工）",
+        "makeUpWorkNote": "5/1 勞動節（全國放假），連休 3 天",
         "best_leave_plan": "免請假：連休 3 天",
         "travel_suggestions": [
           "東南亞輕旅",
@@ -1090,6 +1170,22 @@
           "澎湖藍洞浮潛",
           "綠島夜光浮游生物",
           "沖繩夏日海島"
+        ]
+      },
+      {
+        "id": "teachers-day-2028",
+        "name": "教師節",
+        "nameEn": "Teachers' Day",
+        "dateStart": "2028-09-28",
+        "dateEnd": "2028-09-28",
+        "days": 1,
+        "isSingleDay": true,
+        "makeUpWorkNote": "9/28 教師節國定假日；逢週日補假至週一，逢週六則週五補假（依條例）。",
+        "best_leave_plan": "請 1 天休 4 天：請 9/29，休 9/28~10/1",
+        "travel_suggestions": [
+          "教師節感恩活動、校園開放日",
+          "國內短程輕旅行",
+          "博物館、美術館一日遊"
         ]
       },
       {
@@ -1125,6 +1221,22 @@
         ]
       },
       {
+        "id": "retrocession-2028",
+        "name": "台灣光復節",
+        "nameEn": "Taiwan Retrocession Day",
+        "dateStart": "2028-10-25",
+        "dateEnd": "2028-10-25",
+        "days": 1,
+        "isSingleDay": true,
+        "makeUpWorkNote": "10/25 台灣光復節國定假日；若逢例假日，依規定補假。",
+        "best_leave_plan": "請 2 天休 5 天：請 10/23~10/24，休 10/21~10/25",
+        "travel_suggestions": [
+          "北部紅葉步道、陽明山秋景",
+          "金門、馬祖歷史文化之旅",
+          "台北故宮、知性歷史行程"
+        ]
+      },
+      {
         "id": "constitution-2028",
         "name": "行憲紀念日",
         "nameEn": "Constitution Day",
@@ -1133,7 +1245,7 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "12/25（一）行憲紀念日，連同週末共 3 天",
-        "best_leave_plan": "免請假：12/23（六）~12/25（一）連休 3 天",
+        "best_leave_plan": "請 4 天休 10 天：請 12/26~12/29，休 12/23~1/1",
         "travel_suggestions": [
           "歐洲聖誕市集",
           "日本東京跨年準備",
@@ -1151,7 +1263,7 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "2029/1/1 元旦，連休 3 天",
-        "best_leave_plan": "請 4 天休 9 天：請 1/2~1/5，休 12/30~1/7",
+        "best_leave_plan": "請 4 天休 10 天：請 12/26~12/29，休 12/23~1/1",
         "travel_suggestions": [
           "台北 101 跨年煙火",
           "礁溪溫泉新年泡湯",
@@ -1199,7 +1311,7 @@
         "days": 5,
         "isSingleDay": false,
         "makeUpWorkNote": "清明連假共 5 天",
-        "best_leave_plan": "請 5 天休 12 天：請 4/9~4/13，休 4/4~4/15",
+        "best_leave_plan": "請 2 天休 9 天：請 4/2~4/3，休 3/31~4/8",
         "travel_suggestions": [
           "日本賞櫻",
           "荷蘭庫肯霍夫鬱金香",
@@ -1214,8 +1326,8 @@
         "dateEnd": "2029-05-01",
         "days": 1,
         "isSingleDay": true,
-        "makeUpWorkNote": "5/1 勞動節，無連假（僅適用勞工）",
-        "best_leave_plan": "免請假：連休 1 天",
+        "makeUpWorkNote": "5/1 勞動節（全國放假），無連假",
+        "best_leave_plan": "請 1 天休 4 天：請 4/30，休 4/28~5/1",
         "travel_suggestions": [
           "東南亞輕旅",
           "韓國首爾玫瑰花節",
@@ -1231,7 +1343,7 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "端午節，連休 3 天",
-        "best_leave_plan": "請 5 天休 10 天：請 6/18~6/22，休 6/15~6/24",
+        "best_leave_plan": "請 4 天休 9 天：請 6/11~6/14，休 6/9~6/17",
         "travel_suggestions": [
           "澎湖藍洞浮潛",
           "綠島夜光浮游生物",
@@ -1247,11 +1359,27 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "中秋節，連休 3 天",
-        "best_leave_plan": "請 5 天休 10 天：請 9/24~9/28，休 9/21~9/30",
+        "best_leave_plan": "請 4 天休 10 天：請 9/24~9/27，休 9/21~9/30",
         "travel_suggestions": [
           "北海道大雪山楓葉",
           "阿里山賞月",
           "加拿大楓葉季"
+        ]
+      },
+      {
+        "id": "teachers-day-2029",
+        "name": "教師節",
+        "nameEn": "Teachers' Day",
+        "dateStart": "2029-09-28",
+        "dateEnd": "2029-09-30",
+        "days": 3,
+        "isSingleDay": false,
+        "makeUpWorkNote": "9/28 教師節國定假日；逢週日補假至週一，逢週六則週五補假（依條例）。",
+        "best_leave_plan": "請 4 天休 10 天：請 9/24~9/27，休 9/21~9/30",
+        "travel_suggestions": [
+          "教師節感恩活動、校園開放日",
+          "國內短程輕旅行",
+          "博物館、美術館一日遊"
         ]
       },
       {
@@ -1271,6 +1399,22 @@
         ]
       },
       {
+        "id": "retrocession-2029",
+        "name": "台灣光復節",
+        "nameEn": "Taiwan Retrocession Day",
+        "dateStart": "2029-10-25",
+        "dateEnd": "2029-10-25",
+        "days": 1,
+        "isSingleDay": true,
+        "makeUpWorkNote": "10/25 台灣光復節國定假日；若逢例假日，依規定補假。",
+        "best_leave_plan": "請 1 天休 4 天：請 10/26，休 10/25~10/28",
+        "travel_suggestions": [
+          "北部紅葉步道、陽明山秋景",
+          "金門、馬祖歷史文化之旅",
+          "台北故宮、知性歷史行程"
+        ]
+      },
+      {
         "id": "constitution-2029",
         "name": "行憲紀念日",
         "nameEn": "Constitution Day",
@@ -1279,7 +1423,7 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "12/25（二）行憲紀念日，連同週末共 3 天",
-        "best_leave_plan": "請 1 天休 4 天：請 12/24，休 12/23~12/26",
+        "best_leave_plan": "請 3 天休 9 天：請 12/26~12/28，休 12/22~12/30",
         "travel_suggestions": [
           "歐洲聖誕市集",
           "日本東京跨年準備",
@@ -1345,7 +1489,7 @@
         "days": 4,
         "isSingleDay": false,
         "makeUpWorkNote": "清明連假共 4 天",
-        "best_leave_plan": "請 5 天休 11 天：請 4/8~4/12，休 4/4~4/14",
+        "best_leave_plan": "請 3 天休 9 天：請 4/1~4/3，休 3/30~4/7",
         "travel_suggestions": [
           "日本賞櫻",
           "荷蘭庫肯霍夫鬱金香",
@@ -1360,8 +1504,8 @@
         "dateEnd": "2030-05-01",
         "days": 1,
         "isSingleDay": true,
-        "makeUpWorkNote": "5/1 勞動節，無連假（僅適用勞工）",
-        "best_leave_plan": "免請假：連休 1 天",
+        "makeUpWorkNote": "5/1 勞動節（全國放假），無連假",
+        "best_leave_plan": "請 2 天休 5 天：請 4/29~4/30，休 4/27~5/1",
         "travel_suggestions": [
           "東南亞輕旅",
           "韓國首爾玫瑰花節",
@@ -1401,6 +1545,22 @@
         ]
       },
       {
+        "id": "teachers-day-2030",
+        "name": "教師節",
+        "nameEn": "Teachers' Day",
+        "dateStart": "2030-09-27",
+        "dateEnd": "2030-09-29",
+        "days": 3,
+        "isSingleDay": false,
+        "makeUpWorkNote": "9/28 教師節國定假日；逢週日補假至週一，逢週六則週五補假（依條例）。",
+        "best_leave_plan": "請 4 天休 9 天：請 9/23~9/26，休 9/21~9/29",
+        "travel_suggestions": [
+          "教師節感恩活動、校園開放日",
+          "國內短程輕旅行",
+          "博物館、美術館一日遊"
+        ]
+      },
+      {
         "id": "national-day-2030",
         "name": "國慶日",
         "nameEn": "National Day",
@@ -1414,6 +1574,22 @@
           "台北國慶煙火",
           "日本關西楓葉",
           "韓國雪嶽山楓葉"
+        ]
+      },
+      {
+        "id": "retrocession-2030",
+        "name": "台灣光復節",
+        "nameEn": "Taiwan Retrocession Day",
+        "dateStart": "2030-10-25",
+        "dateEnd": "2030-10-27",
+        "days": 3,
+        "isSingleDay": false,
+        "makeUpWorkNote": "10/25 台灣光復節國定假日；若逢例假日，依規定補假。",
+        "best_leave_plan": "請 4 天休 9 天：請 10/21~10/24，休 10/19~10/27",
+        "travel_suggestions": [
+          "北部紅葉步道、陽明山秋景",
+          "金門、馬祖歷史文化之旅",
+          "台北故宮、知性歷史行程"
         ]
       },
       {
@@ -1475,7 +1651,7 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "2/28 紀念日，連休 3 天",
-        "best_leave_plan": "請 5 天休 10 天：請 3/3~3/7，休 2/28~3/9",
+        "best_leave_plan": "請 4 天休 9 天：請 2/24~2/27，休 2/22~3/2",
         "travel_suggestions": [
           "阿里山櫻花季",
           "小琉球浮潛",
@@ -1491,7 +1667,7 @@
         "days": 4,
         "isSingleDay": false,
         "makeUpWorkNote": "清明連假共 4 天",
-        "best_leave_plan": "請 5 天休 11 天：請 4/7~4/11，休 4/3~4/13",
+        "best_leave_plan": "請 3 天休 9 天：請 3/31~4/2，休 3/29~4/6",
         "travel_suggestions": [
           "日本賞櫻",
           "荷蘭庫肯霍夫鬱金香",
@@ -1506,8 +1682,8 @@
         "dateEnd": "2031-05-01",
         "days": 1,
         "isSingleDay": true,
-        "makeUpWorkNote": "5/1 勞動節，無連假（僅適用勞工）",
-        "best_leave_plan": "免請假：連休 1 天",
+        "makeUpWorkNote": "5/1 勞動節（全國放假），無連假",
+        "best_leave_plan": "請 1 天休 4 天：請 5/2，休 5/1~5/4",
         "travel_suggestions": [
           "東南亞輕旅",
           "韓國首爾玫瑰花節",
@@ -1528,6 +1704,22 @@
           "澎湖藍洞浮潛",
           "綠島夜光浮游生物",
           "沖繩夏日海島"
+        ]
+      },
+      {
+        "id": "teachers-day-2031",
+        "name": "教師節",
+        "nameEn": "Teachers' Day",
+        "dateStart": "2031-09-27",
+        "dateEnd": "2031-09-29",
+        "days": 3,
+        "isSingleDay": false,
+        "makeUpWorkNote": "9/28 教師節國定假日；逢週日補假至週一，逢週六則週五補假（依條例）。",
+        "best_leave_plan": "請 3 天休 9 天：請 9/30、10/2~10/3，休 9/27~10/5",
+        "travel_suggestions": [
+          "教師節感恩活動、校園開放日",
+          "國內短程輕旅行",
+          "博物館、美術館一日遊"
         ]
       },
       {
@@ -1555,11 +1747,27 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "國慶日，連休 3 天",
-        "best_leave_plan": "請 5 天休 10 天：請 10/13~10/17，休 10/10~10/19",
+        "best_leave_plan": "請 4 天休 9 天：請 10/6~10/9，休 10/4~10/12",
         "travel_suggestions": [
           "台北國慶煙火",
           "日本關西楓葉",
           "韓國雪嶽山楓葉"
+        ]
+      },
+      {
+        "id": "retrocession-2031",
+        "name": "台灣光復節",
+        "nameEn": "Taiwan Retrocession Day",
+        "dateStart": "2031-10-24",
+        "dateEnd": "2031-10-26",
+        "days": 3,
+        "isSingleDay": false,
+        "makeUpWorkNote": "10/25 台灣光復節國定假日；若逢例假日，依規定補假。",
+        "best_leave_plan": "請 4 天休 9 天：請 10/20~10/23，休 10/18~10/26",
+        "travel_suggestions": [
+          "北部紅葉步道、陽明山秋景",
+          "金門、馬祖歷史文化之旅",
+          "台北故宮、知性歷史行程"
         ]
       },
       {
@@ -1621,7 +1829,7 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "2/28 紀念日，連休 3 天",
-        "best_leave_plan": "請 5 天休 10 天：請 3/1~3/5，休 2/27~3/7",
+        "best_leave_plan": "請 4 天休 9 天：請 2/23~2/26，休 2/21~2/29",
         "travel_suggestions": [
           "阿里山櫻花季",
           "小琉球浮潛",
@@ -1652,7 +1860,7 @@
         "dateEnd": "2032-05-02",
         "days": 3,
         "isSingleDay": false,
-        "makeUpWorkNote": "5/1 勞動節，連休 3 天（僅適用勞工）",
+        "makeUpWorkNote": "5/1 勞動節（全國放假），連休 3 天",
         "best_leave_plan": "免請假：連休 3 天",
         "travel_suggestions": [
           "東南亞輕旅",
@@ -1669,7 +1877,7 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "端午節，連休 3 天",
-        "best_leave_plan": "請 5 天休 10 天：請 6/14~6/18，休 6/11~6/20",
+        "best_leave_plan": "請 4 天休 9 天：請 6/7~6/10，休 6/5~6/13",
         "travel_suggestions": [
           "澎湖藍洞浮潛",
           "綠島夜光浮游生物",
@@ -1693,6 +1901,22 @@
         ]
       },
       {
+        "id": "teachers-day-2032",
+        "name": "教師節",
+        "nameEn": "Teachers' Day",
+        "dateStart": "2032-09-28",
+        "dateEnd": "2032-09-28",
+        "days": 1,
+        "isSingleDay": true,
+        "makeUpWorkNote": "9/28 教師節國定假日；逢週日補假至週一，逢週六則週五補假（依條例）。",
+        "best_leave_plan": "請 1 天休 4 天：請 9/27，休 9/25~9/28",
+        "travel_suggestions": [
+          "教師節感恩活動、校園開放日",
+          "國內短程輕旅行",
+          "博物館、美術館一日遊"
+        ]
+      },
+      {
         "id": "national-day-2032",
         "name": "國慶日",
         "nameEn": "National Day",
@@ -1709,6 +1933,22 @@
         ]
       },
       {
+        "id": "retrocession-2032",
+        "name": "台灣光復節",
+        "nameEn": "Taiwan Retrocession Day",
+        "dateStart": "2032-10-23",
+        "dateEnd": "2032-10-25",
+        "days": 3,
+        "isSingleDay": false,
+        "makeUpWorkNote": "10/25 台灣光復節國定假日；若逢例假日，依規定補假。",
+        "best_leave_plan": "請 4 天休 9 天：請 10/26~10/29，休 10/23~10/31",
+        "travel_suggestions": [
+          "北部紅葉步道、陽明山秋景",
+          "金門、馬祖歷史文化之旅",
+          "台北故宮、知性歷史行程"
+        ]
+      },
+      {
         "id": "constitution-2032",
         "name": "行憲紀念日",
         "nameEn": "Constitution Day",
@@ -1717,7 +1957,7 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "12/25（六）行憲紀念日，補假 12/27（一），連休 3 天",
-        "best_leave_plan": "免請假：12/25（六）~12/27（一）連休 3 天",
+        "best_leave_plan": "請 3 天休 9 天：請 12/28~12/30，休 12/25~1/2",
         "travel_suggestions": [
           "歐洲聖誕市集",
           "日本東京跨年準備",
@@ -1735,7 +1975,7 @@
         "days": 3,
         "isSingleDay": false,
         "makeUpWorkNote": "2033/1/1 元旦，連休 3 天",
-        "best_leave_plan": "請 5 天休 10 天：請 1/3~1/7，休 12/31~1/9",
+        "best_leave_plan": "請 3 天休 9 天：請 12/28~12/30，休 12/25~1/2",
         "travel_suggestions": [
           "台北 101 跨年煙火",
           "礁溪溫泉新年泡湯",
@@ -1798,7 +2038,7 @@
         "dateEnd": "2033-05-02",
         "days": 3,
         "isSingleDay": false,
-        "makeUpWorkNote": "5/1 勞動節，連休 3 天（僅適用勞工）",
+        "makeUpWorkNote": "5/1 勞動節（全國放假），連休 3 天",
         "best_leave_plan": "免請假：連休 3 天",
         "travel_suggestions": [
           "東南亞輕旅",
@@ -1839,6 +2079,22 @@
         ]
       },
       {
+        "id": "teachers-day-2033",
+        "name": "教師節",
+        "nameEn": "Teachers' Day",
+        "dateStart": "2033-09-28",
+        "dateEnd": "2033-09-28",
+        "days": 1,
+        "isSingleDay": true,
+        "makeUpWorkNote": "9/28 教師節國定假日；逢週日補假至週一，逢週六則週五補假（依條例）。",
+        "best_leave_plan": "請 2 天休 5 天：請 9/26~9/27，休 9/24~9/28",
+        "travel_suggestions": [
+          "教師節感恩活動、校園開放日",
+          "國內短程輕旅行",
+          "博物館、美術館一日遊"
+        ]
+      },
+      {
         "id": "national-day-2033",
         "name": "國慶日",
         "nameEn": "National Day",
@@ -1855,6 +2111,22 @@
         ]
       },
       {
+        "id": "retrocession-2033",
+        "name": "台灣光復節",
+        "nameEn": "Taiwan Retrocession Day",
+        "dateStart": "2033-10-25",
+        "dateEnd": "2033-10-25",
+        "days": 1,
+        "isSingleDay": true,
+        "makeUpWorkNote": "10/25 台灣光復節國定假日；若逢例假日，依規定補假。",
+        "best_leave_plan": "請 1 天休 4 天：請 10/24，休 10/22~10/25",
+        "travel_suggestions": [
+          "北部紅葉步道、陽明山秋景",
+          "金門、馬祖歷史文化之旅",
+          "台北故宮、知性歷史行程"
+        ]
+      },
+      {
         "id": "constitution-2033",
         "name": "行憲紀念日",
         "nameEn": "Constitution Day",
@@ -1863,7 +2135,7 @@
         "days": 2,
         "isSingleDay": false,
         "makeUpWorkNote": "12/25（日）行憲紀念日，補假 12/26（一），連休 2 天",
-        "best_leave_plan": "免請假：12/25（日）~12/26（一）連休 2 天",
+        "best_leave_plan": "請 4 天休 9 天：請 12/27~12/30，休 12/24~1/1",
         "travel_suggestions": [
           "歐洲聖誕市集",
           "日本東京跨年準備",

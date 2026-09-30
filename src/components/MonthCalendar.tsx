@@ -1,5 +1,6 @@
 'use client'
 
+import { useState, useEffect } from 'react'
 import type { HolidayItem } from '@/src/types/holiday'
 import { getMonthGrid, getShortHolidayLabel, WEEKDAY_LABELS, MONTH_NAMES } from '@/lib/calendar'
 
@@ -42,6 +43,15 @@ export function MonthCalendar({ year, month, holidays, size = 'default' }: Month
   const title = `${year} 年 ${MONTH_NAMES[month - 1]}`
   const isLarge = size === 'large'
 
+  const [todayStr, setTodayStr] = useState<string | null>(null)
+  useEffect(() => {
+    const t = new Date()
+    const y = t.getFullYear()
+    const m = String(t.getMonth() + 1).padStart(2, '0')
+    const d = String(t.getDate()).padStart(2, '0')
+    setTodayStr(`${y}-${m}-${d}`)
+  }, [])
+
   return (
     <div className={`rounded-lg border border-slate-200 bg-white overflow-hidden shadow-sm w-full min-w-0 ${isLarge ? 'max-w-md' : ''}`}>
       <div className={`bg-slate-700 text-white font-bold text-center truncate ${isLarge ? 'px-3 py-2 text-sm' : 'px-2 py-1.5 text-xs'}`}>
@@ -74,6 +84,7 @@ export function MonthCalendar({ year, month, holidays, size = 'default' }: Month
               {row.map((cell, ci) => {
                 const isSun = ci === 0
                 const isSat = ci === 6
+                const isToday = !!todayStr && cell.yyyymmdd === todayStr
                 let bg = ''
                 let textColor = 'text-slate-800'
                 if (cell.isHoliday) {
@@ -89,11 +100,18 @@ export function MonthCalendar({ year, month, holidays, size = 'default' }: Month
                   <td
                     key={ci}
                     className={`text-center align-top ${isLarge ? 'py-2 px-0' : 'py-0.5 px-0'} ${bg} ${cell.date !== null ? textColor : ''}`}
-                    title={cell.holidayName ? `連假：${cell.holidayName}` : undefined}
+                    title={cell.holidayName ? `連假：${cell.holidayName}` : isToday ? '今天' : undefined}
                   >
                     {cell.date !== null ? (
                       <span className="inline-flex flex-col items-center justify-center gap-0 leading-tight">
-                        <span className="tabular-nums">{cell.date}</span>
+                        <span
+                          className={`tabular-nums ${isToday
+                            ? `inline-flex items-center justify-center rounded-full bg-sky-500 text-white font-bold leading-none ${isLarge ? 'w-7 h-7 text-sm' : 'w-5 h-5 text-[11px]'}`
+                            : ''
+                          }`}
+                        >
+                          {cell.date}
+                        </span>
                         {cell.holidayName && (
                           <span className={`leading-tight text-amber-800 whitespace-nowrap ${isLarge ? 'text-xs' : 'text-[9px]'}`}>
                             {getShortHolidayLabel(cell.holidayName)}

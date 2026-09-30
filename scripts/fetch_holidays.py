@@ -47,6 +47,7 @@ USER_AGENT = "Mozilla/5.0 (compatible; taiwan-holiday-tw/1.0; +https://taiwan.ho
 # 若列表頁抓不到年度連結，可由此直接指定公告頁（依人事總處實際公告增修）
 FALLBACK_YEAR_URLS: dict[str, str] = {
     "2026": "https://www.dgpa.gov.tw/information?pid=12574&uid=41",
+    "2027": "https://www.dgpa.gov.tw/information?uid=30&pid=12982",
 }
 
 # 節日名稱對應：從公告常用用詞對到本站 id、英文名、預設推薦行程
