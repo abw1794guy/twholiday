@@ -14,8 +14,11 @@
  */
 import type { HolidayItem, HolidaysData } from '@/src/types/holiday'
 import holidaysJson from '@/data/holidays.json'
+import { filterPublicYears } from '@/lib/years'
 
 const data = holidaysJson as HolidaysData
+
+export { filterPublicYears } from '@/lib/years'
 
 /**
  * 取得指定年份的國定假日列表
@@ -26,10 +29,10 @@ export function getHolidaysByYear(year: string): HolidayItem[] {
 }
 
 /**
- * 取得所有已支援的年份
+ * 取得前台可切換的年份（非 JSON 內全部年份）
  */
-export function getAvailableYears(): string[] {
-  return Object.keys(data.years).sort()
+export function getAvailableYears(now?: Date): string[] {
+  return filterPublicYears(Object.keys(data.years), data.year_meta, now ?? new Date())
 }
 
 /**

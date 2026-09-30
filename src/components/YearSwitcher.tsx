@@ -9,7 +9,7 @@ interface YearSwitcherProps {
 }
 
 export function YearSwitcher({ years, selectedYear }: YearSwitcherProps) {
-  const MAX = 7
+  const MAX = 5
   const idx = years.indexOf(selectedYear)
 
   const getDisplayYears = () => {

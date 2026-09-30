@@ -2,6 +2,7 @@
 
 import { useMemo } from 'react'
 import type { HolidaysData } from '@/src/types/holiday'
+import { filterPublicYears } from '@/lib/years'
 import { YearSwitcher } from './YearSwitcher'
 import { SectionNav } from './SectionNav'
 import { YearIntroSection } from './YearIntroSection'
@@ -17,8 +18,8 @@ interface HolidayPageContentProps {
 
 export function HolidayPageContent({ data, initialYear }: HolidayPageContentProps) {
   const years = useMemo(
-    () => Object.keys(data.years).sort(),
-    [data.years]
+    () => filterPublicYears(Object.keys(data.years), data.year_meta),
+    [data.years, data.year_meta]
   )
 
   const selectedYear = initialYear

@@ -2,7 +2,7 @@
   "meta": {
     "source": "行政院人事行政總處政府行政機關辦公日曆表",
     "lastUpdated": "2026-09-30",
-    "updateNote": "實際以行政院人事行政總處公告為準。2027 年（民國 116 年）已依人事行政總處 115.05.21 公告之辦公日曆表更新；全年放假 121 日、無補班；3 日以上連假計 9 個。2025 年 5 月立法院三讀通過《紀念日及節日實施條例》修正案（俗稱「4+1」）：新增教師節（9/28）、台灣光復節（10/25）等國定假日，行憲紀念日（12/25）放假，勞動節（5/1）改為全國放假。"
+    "updateNote": "實際以行政院人事行政總處公告為準。2025–2027 已對照人事總處辦公日曆表核對：2025 含春節 2/8 補班與下半年新增教師節／光復節／行憲；2026、2027 為正式公告且無補班。前台僅顯示近年份（去年～官方最後一年＋1 年預估）。"
   },
   "year_meta": {
     "2023": {
@@ -23,11 +23,11 @@
     },
     "2025": {
       "status": "official",
-      "announcement": "行政院人事行政總處已正式公告",
+      "announcement": "行政院人事行政總處已正式公告（含 114.06.13 修正版）",
       "longestHolidayName": "春節",
       "longestHolidayDays": 9,
       "bestTrickLeaveDays": 0,
-      "note": "2025 年資料依行政院人事行政總處官方公告。"
+      "note": "2025 年依人事總處辦公日曆表；春節期間 2/8 補班一日。下半年依修正版新增教師節、光復節、行憲紀念日。"
     },
     "2026": {
       "status": "official",
@@ -35,7 +35,7 @@
       "longestHolidayName": "春節",
       "longestHolidayDays": 9,
       "bestTrickLeaveDays": 0,
-      "note": "2026 年資料依行政院人事行政總處官方公告。"
+      "note": "2026 年依人事總處官方辦公日曆表；全年放假 120 日、無補班。"
     },
     "2027": {
       "status": "official",
@@ -582,8 +582,8 @@
         "dateEnd": "2025-02-02",
         "days": 9,
         "isSingleDay": false,
-        "makeUpWorkNote": "農曆春節連休 9 天",
-        "best_leave_plan": "免請假：連休 9 天",
+        "makeUpWorkNote": "農曆春節連休 9 天（1/25～2/2）；1/27 彈性放假，2/8（六）補班",
+        "best_leave_plan": "免請假：連休 9 天（注意 2/8 補班）",
         "travel_suggestions": [
           "日本北海道雪祭",
           "東南亞避寒度假",
@@ -630,8 +630,8 @@
         "dateEnd": "2025-05-01",
         "days": 1,
         "isSingleDay": true,
-        "makeUpWorkNote": "5/1 勞動節（全國放假），無連假",
-        "best_leave_plan": "請 1 天休 4 天：請 5/2，休 5/1~5/4",
+        "makeUpWorkNote": "5/1 勞動節，無連假（當時僅適用勞工；公務員依辦公日曆表不放假）",
+        "best_leave_plan": "請 1 天休 4 天：請 5/2，休 5/1~5/4（勞工）",
         "travel_suggestions": [
           "東南亞輕旅",
           "韓國首爾玫瑰花節",
@@ -662,7 +662,7 @@
         "dateEnd": "2025-09-29",
         "days": 3,
         "isSingleDay": false,
-        "makeUpWorkNote": "9/28 教師節國定假日；逢週日補假至週一，逢週六則週五補假（依條例）。",
+        "makeUpWorkNote": "9/28（日）教師節／孔子誕辰紀念日，補假 9/29（一），連休 3 天（9/27～9/29）",
         "best_leave_plan": "請 4 天休 10 天：請 9/30~10/3，休 9/27~10/6",
         "travel_suggestions": [
           "教師節感恩活動、校園開放日",
@@ -710,7 +710,7 @@
         "dateEnd": "2025-10-26",
         "days": 3,
         "isSingleDay": false,
-        "makeUpWorkNote": "10/25 台灣光復節國定假日；若逢例假日，依規定補假。",
+        "makeUpWorkNote": "10/25（六）臺灣光復暨金門古寧頭大捷紀念日，補假 10/24（五），連休 3 天（10/24～10/26）",
         "best_leave_plan": "請 4 天休 9 天：請 10/20~10/23，休 10/18~10/26",
         "travel_suggestions": [
           "北部紅葉步道、陽明山秋景",
@@ -760,7 +760,7 @@
         "dateEnd": "2026-02-22",
         "days": 9,
         "isSingleDay": false,
-        "makeUpWorkNote": "農曆春節連休 9 天",
+        "makeUpWorkNote": "農曆春節連休 9 天（2/14～2/22）；除夕前一日（2/15）逢日，於 2/20（五）補假",
         "best_leave_plan": "請 4 天休 16 天：請 2/23~2/26，連 228 紀念日休到 3/1",
         "travel_suggestions": [
           "日本北海道雪祭",
@@ -776,7 +776,7 @@
         "dateEnd": "2026-03-01",
         "days": 3,
         "isSingleDay": false,
-        "makeUpWorkNote": "2/28 紀念日，連休 3 天",
+        "makeUpWorkNote": "2/28（六）和平紀念日，補假 2/27（五），連休 3 天",
         "best_leave_plan": "請 4 天休 16 天：請 2/23~2/26，休 2/14~3/1",
         "travel_suggestions": [
           "阿里山櫻花季",
@@ -872,7 +872,7 @@
         "dateEnd": "2026-10-26",
         "days": 3,
         "isSingleDay": false,
-        "makeUpWorkNote": "10/25 台灣光復節國定假日；若逢例假日，依規定補假。",
+        "makeUpWorkNote": "10/25（日）臺灣光復暨金門古寧頭大捷紀念日，補假 10/26（一），連休 3 天（10/24～10/26）",
         "best_leave_plan": "請 4 天休 9 天：請 10/27~10/30，休 10/24~11/1",
         "travel_suggestions": [
           "北部紅葉步道、陽明山秋景",

@@ -1,4 +1,5 @@
 import type { HolidaysData } from '@/src/types/holiday'
+import { filterPublicYears } from '@/lib/years'
 
 interface SchemaOrgJsonLdProps {
   data: HolidaysData
@@ -8,7 +9,7 @@ interface SchemaOrgJsonLdProps {
  * Schema.org Dataset + Table 結構化資料，供 Google 等搜尋引擎抓取
  */
 export function SchemaOrgJsonLd({ data }: SchemaOrgJsonLdProps) {
-  const years = Object.keys(data.years).sort()
+  const years = filterPublicYears(Object.keys(data.years), data.year_meta)
   const allRows: { name: string; dateStart: string; dateEnd: string; days: number }[] = []
   years.forEach((y) => {
     const list = data.years[y] ?? []
@@ -100,7 +101,7 @@ export function SchemaOrgJsonLd({ data }: SchemaOrgJsonLdProps) {
         name: '人事行政總處的補班規定是什麼？',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: '依據最新規定，目前僅針對「除夕前一日（小年夜）」及「兒童節與民族掃墓節（清明節）」實施彈性放假與補班。其他國定假日若落在週二或週四，將不再實施彈性放假。',
+          text: '自《紀念日及節日實施條例》與相關處理要點修正後，政府行政機關已取消「彈性放假再補班」做法；放假日逢例假日則於前後上班日補假。2025 年春節仍有 2/8 補班一日；2026、2027 年辦公日曆表均無補班。實際以人事行政總處當年公告為準。',
         },
       },
       {
