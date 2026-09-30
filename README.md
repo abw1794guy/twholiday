@@ -16,6 +16,19 @@ npm run build
 npm start
 ```
 
+靜態匯出產物在 `out/`（`next.config.mjs` 已設 `output: 'export'`）。
+
+### Cloudflare Pages 部署設定
+
+本專案是**純靜態站**，請在 Cloudflare Pages 建置設定使用：
+
+| 項目 | 建議值 |
+|------|--------|
+| Build command | `npm run build` |
+| Build output directory | `out` |
+
+不要使用 `npx @cloudflare/next-on-pages`（該工具給 SSR／Edge 用；搭配靜態匯出易因 wrangler peer 依賴衝突建置失敗）。
+
 ## 如何測試
 
 ### 1. 測試網站（Next.js）
