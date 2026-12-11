@@ -20,6 +20,13 @@ export interface GuideScenario {
   body: string[]
 }
 
+/** 連假時間軸（旗艦攻略用，一眼看出哪天放假／要請） */
+export interface GuideTimelineDay {
+  label: string
+  weekday: string
+  kind: 'work' | 'holiday' | 'leave' | 'weekend'
+}
+
 /** 攻略文編輯層（日期仍以 holidays.json／Open Data 為準） */
 export interface GuideEditorial {
   slug: string
@@ -30,10 +37,14 @@ export interface GuideEditorial {
   description: string
   /** 是否為全年請假總覽 */
   isYearOverview?: boolean
+  /** 開頭一句話 hook（比 intro 更短、更搶眼） */
+  hook?: string
   intro: string[]
   leaveDetail: string[]
   /** 可選：請假方案表 */
   leaveOptions?: GuideLeaveOption[]
+  /** 可選：連假時間軸 */
+  timeline?: GuideTimelineDay[]
   /** 可選：情境攻略 */
   scenarios?: GuideScenario[]
   notes: string[]
