@@ -25,9 +25,9 @@ export function SchemaOrgJsonLd({ data }: SchemaOrgJsonLdProps) {
 
   // Google Dataset 結構化資料：description 須約 50–5000 字元；license 建議填寫
   const datasetDescription =
-    `本資料集彙整台灣各年度國定假日、政府行政機關辦公日曆表之放假起迄日期、連假天數、補班補假說明與請假攻略建議。` +
-    `資料來源參考${data.meta.source}；已公告年份以官方核定為準，預估版年份僅供參考，實際放假仍以行政院人事行政總處公告為準。` +
-    `適合規劃休假、旅遊與人事排程。${data.meta.updateNote ?? ''}`
+    `本資料集彙整台灣國定假日、政府行政機關辦公日曆表之放假起迄日期、連假天數、補班補假說明與請假攻略建議。` +
+    `放假日期來源為政府資料開放平臺 data.gov.tw 資料集 14718（人事總處辦公日曆表）；本站僅公開已有官方開放資料之今年與明年。` +
+    `實際放假仍以行政院人事行政總處公告為準；請假攻略僅供參考。${data.meta.updateNote ?? ''}`
 
   const dataset = {
     '@context': 'https://schema.org',

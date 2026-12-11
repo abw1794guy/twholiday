@@ -1,0 +1,66 @@
+name: Monthly Taiwan Open Data Holidays
+
+on:
+  schedule:
+    # 每月 1 號 16:00 UTC ≈ 台灣時間 00:00
+    - cron: "0 16 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: monthly-tw-opendata
+  cancel-in-progress: false
+
+jobs:
+  update-holidays:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch Open Data and merge
+        id: fetch
+        run: |
+          set -euo pipefail
+          Y=$(date -u +%Y)
+          NEXT=$((Y + 1))
+          echo "Updating years ${Y},${NEXT} from data.gov.tw 14718"
+          python scripts/fetch_opendata_holidays.py \
+            --merge \
+            --output data/holidays.json \
+            --years "${Y},${NEXT}"
+          if git diff --quiet -- data/holidays.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No holiday data changes."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "Holiday data changed."
+            git diff --stat -- data/holidays.json
+          fi
+
+      - name: Create Pull Request
+        if: steps.fetch.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "data: monthly Taiwan holidays from data.gov.tw 14718"
+          title: "data: monthly Taiwan holidays (Open Data 14718)"
+          body: |
+            自動每月更新台灣國定假日／辦公日曆（今年＋明年）。
+
+            - 來源：https://data.gov.tw/dataset/14718
+            - 腳本：`scripts/fetch_opendata_holidays.py`
+            - 合併：更新日期／天數，保留請假攻略與旅遊建議
+
+            請人工核對 diff 後再合併。實際放假仍以人事總處公告為準。
+          branch: data/tw-opendata-monthly
+          delete-branch: true
+          add-paths: |
+            data/holidays.json

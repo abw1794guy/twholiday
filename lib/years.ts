@@ -1,33 +1,29 @@
 import type { YearMeta } from '@/src/types/holiday'
 
 /**
- * 前台可切換／產生靜態頁的年份範圍：
- * - 下限：今年 − 1
- * - 上限：最後一個官方／歷史年 + 1（僅多留一年預估）
- * JSON 可保留更遠年度，但不對外露出。
+ * 前台只公開「今年＋明年」，且僅限官方／歷史資料（來自政府 Open Data）。
+ * 預估年份不露出，避免日期錯誤。
  */
 export function filterPublicYears(
   allYears: string[],
   yearMeta: Record<string, YearMeta>,
   now: Date = new Date()
 ): string[] {
-  const sorted = [...allYears]
-    .map(Number)
-    .filter((n) => !Number.isNaN(n))
-    .sort((a, b) => a - b)
-  if (!sorted.length) return []
-
+  const available = new Set(
+    allYears.map(Number).filter((n) => !Number.isNaN(n))
+  )
   const currentYear = now.getFullYear()
-  const officialOrHistorical = sorted.filter((y) => {
-    const status = yearMeta[String(y)]?.status
-    return status === 'official' || status === 'historical'
-  })
-  const lastTrusted = officialOrHistorical.length
-    ? Math.max(...officialOrHistorical)
-    : currentYear
+  const candidates = [currentYear, currentYear + 1]
 
-  const start = currentYear - 1
-  const end = Math.max(lastTrusted + 1, currentYear)
-
-  return sorted.filter((y) => y >= start && y <= end).map(String)
+  return candidates
+    .filter((y) => {
+      if (!available.has(y)) return false
+      const status = yearMeta[String(y)]?.status
+      // 無 year_meta 時保守：有資料才顯示，但排除明確 predicted
+      if (status === 'predicted') return false
+      if (status === 'official' || status === 'historical') return true
+      // meta 缺失時仍允許（假設已由 Open Data 寫入）
+      return status == null
+    })
+    .map(String)
 }

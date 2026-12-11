@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-行政院人事行政總處「政府行政機關辦公日曆表」監控爬蟲
+行政院人事行政總處「政府行政機關辦公日曆表」公告頁爬蟲（備援）
 
-用途：定期抓取 DGPA 公告之連假與補班資訊，產出符合 data/holidays.json
-      Schema 的 JSON，供 taiwan.holiday.tw 網站使用。
+主線請改用 scripts/fetch_opendata_holidays.py（data.gov.tw 資料集 14718）。
+本腳本僅在 Open Data CSV 異常、需對照公告頁時使用。
+
+用途：抓取 DGPA 公告之連假與補班資訊，產出符合 data/holidays.json Schema 的 JSON。
 
 資料來源：https://www.dgpa.gov.tw → 辦公日曆表 (informationlist?uid=41)
 
@@ -43,7 +45,7 @@ except ImportError:
 # ---------------------------------------------------------------------------
 DGPA_BASE = "https://www.dgpa.gov.tw"
 CALENDAR_LIST_URL = "https://www.dgpa.gov.tw/informationlist?uid=41"  # 辦公日曆表
-USER_AGENT = "Mozilla/5.0 (compatible; taiwan-holiday-tw/1.0; +https://taiwan.holiday.tw)"
+USER_AGENT = "Mozilla/5.0 (compatible; holiday-twtool-tw/1.0; +https://holiday.twtool.tw)"
 # 若列表頁抓不到年度連結，可由此直接指定公告頁（依人事總處實際公告增修）
 FALLBACK_YEAR_URLS: dict[str, str] = {
     "2026": "https://www.dgpa.gov.tw/information?pid=12574&uid=41",

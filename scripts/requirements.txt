@@ -1,4 +1,5 @@
-# 用於 scripts/fetch_holidays.py
+# 用於 scripts/fetch_holidays.py（備援爬蟲）
 requests>=2.28.0
 beautifulsoup4>=4.11.0
 lxml>=4.9.0
+# fetch_opendata_holidays.py 僅用標準庫，無需額外套件

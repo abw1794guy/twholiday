@@ -2,6 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
+html,
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
 /* 廣告位預留樣式，方便之後掛載廣告腳本 */
 .ad-banner-top {
   min-height: 90px;

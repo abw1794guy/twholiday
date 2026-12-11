@@ -1,8 +1,8 @@
 {
   "meta": {
-    "source": "行政院人事行政總處政府行政機關辦公日曆表",
-    "lastUpdated": "2026-09-30",
-    "updateNote": "實際以行政院人事行政總處公告為準。2025–2027 已對照人事總處辦公日曆表核對：2025 含春節 2/8 補班與下半年新增教師節／光復節／行憲；2026、2027 為正式公告且無補班。前台僅顯示近年份（去年～官方最後一年＋1 年預估）。"
+    "source": "行政院人事行政總處政府行政機關辦公日曆表（data.gov.tw 資料集 14718）",
+    "lastUpdated": "2026-12-11",
+    "updateNote": "實際以行政院人事行政總處公告為準。2025–2027 已對照人事總處辦公日曆表核對：2025 含春節 2/8 補班與下半年新增教師節／光復節／行憲；2026、2027 為正式公告且無補班。前台僅顯示近年份（去年～官方最後一年＋1 年預估）。 Open Data 自動更新於 2026-12-11。"
   },
   "year_meta": {
     "2023": {
@@ -834,8 +834,8 @@
       },
       {
         "id": "mid-autumn-2026",
-        "name": "中秋節／教師節",
-        "nameEn": "Mid-Autumn Festival & Teachers' Day",
+        "name": "中秋節",
+        "nameEn": "Mid-Autumn Festival",
         "dateStart": "2026-09-25",
         "dateEnd": "2026-09-28",
         "days": 4,
@@ -1073,6 +1073,18 @@
           "日本東京跨年準備",
           "台北信義區聖誕燈海"
         ]
+      },
+      {
+        "id": "makeup-holiday-2027",
+        "name": "補假",
+        "nameEn": "Compensatory Holiday",
+        "dateStart": "2027-12-31",
+        "dateEnd": "2027-12-31",
+        "days": 1,
+        "isSingleDay": true,
+        "makeUpWorkNote": null,
+        "best_leave_plan": "單日假：可依需求請假搭配週末（以人事總處公告為準）",
+        "travel_suggestions": []
       }
     ],
     "2028": [

@@ -3,14 +3,9 @@
  *
  * 資料來源：data/holidays.json
  *
- * === AI 自動化更新註釋 ===
- * 未來可透過以下方式實現年年自動更新：
- * 1. 撰寫 Python 爬蟲 scripts/fetch_holidays.py，定期抓取行政院人事行政總處
- *    (https://www.dgpa.gov.tw) 之「政府行政機關辦公日曆表」公告。
- * 2. 爬蟲解析 Excel/PDF 或網頁上的連假、補班日，輸出符合本 Schema 的 JSON。
- * 3. 將輸出寫入或 PR 至 data/holidays.json，或透過 CI 定時更新。
- * 4. 欄位對應：dateStart/dateEnd → 公告之放假日區間；
- *    makeUpWorkNote → 補班日備註；best_leave_plan 可由規則或簡單 NLP 產生。
+ * 主線更新：scripts/fetch_opendata_holidays.py（data.gov.tw 資料集 14718）
+ * 前台僅露出今年＋明年且非 predicted 的年度（見 lib/years.ts）。
+ * 備援爬蟲：scripts/fetch_holidays.py
  */
 import type { HolidayItem, HolidaysData } from '@/src/types/holiday'
 import holidaysJson from '@/data/holidays.json'

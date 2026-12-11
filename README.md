@@ -1,6 +1,8 @@
-# taiwan.holiday.tw — 台灣國定假日請假攻略
+# holiday.twtool.tw — 台灣國定假日請假攻略
 
-2026–2027 台灣最強請假攻略（免補班版）。Next.js 14 (App Router) + Tailwind CSS。
+台灣國定假日、連假日期與請假攻略（請 X 天休 Y 天）。Next.js 14 (App Router) + Tailwind CSS 靜態匯出。
+
+前台僅呈現**今年＋明年**，資料以 [data.gov.tw 14718](https://data.gov.tw/dataset/14718) 為準；請假攻略僅供參考，實際放假以人事總處公告為準。
 
 ## 開發
 
@@ -31,56 +33,38 @@ npm start
 
 ## 如何測試
 
-### 1. 測試網站（Next.js）
-
 ```bash
 npm run dev
 ```
 
-瀏覽器開啟 **http://localhost:3000**，確認：
-
-- 頂部有「2026-2027 台灣最強請假攻略（免補班版）」標題
-- 可切換 2026 / 2027 年
-- 每個假期卡片有節日名稱、日期、天數、綠色攻略標籤、推薦行程
-- 長假卡片下方有「贊助商內容：推薦行程」區塊
-
-**建置測試**（確認無編譯錯誤）：
+瀏覽器開啟 **http://localhost:3000**，確認年份切換、連假卡片與請假攻略正常。
 
 ```bash
 npm run build
 ```
 
-### 2. 測試 Python 爬蟲
-
-```bash
-cd scripts
-pip install -r requirements.txt
-python fetch_holidays.py --years 2026 --insecure
-```
-
-有輸出 JSON 且內含 `"years": { "2026": [ ... ] }` 即表示爬蟲正常。若要寫入並與現有資料合併：
-
-```bash
-python fetch_holidays.py --merge --output ../data/holidays.json --insecure
-```
-
 ## 資料更新
 
-- 核心資料：`data/holidays.json`
-- 來源：行政院人事行政總處政府行政機關辦公日曆表
-- **Python 爬蟲**（監控行政院公告、產出/合併 JSON）：
-  ```bash
-  cd scripts && pip install -r requirements.txt
-  python fetch_holidays.py                        # 僅列印，不寫入
-  python fetch_holidays.py -o ../data/holidays.json --merge   # 與現有 JSON 合併後寫入
-  python fetch_holidays.py --years 2026,2027 --insecure -v   # 憑證異常時用 --insecure；-v 除錯
-  ```
-  - `--merge`：保留現有 `dateStart`/`dateEnd` 等欄位，只更新天數與補班備註。
-  - 若環境連線政府網站發生 SSL 錯誤，可加 `--insecure`（僅建議在信任網路下使用）。
+### 主線：Open Data（每月）
+
+```bash
+python scripts/fetch_opendata_holidays.py --merge --output data/holidays.json --years 2025,2026,2027
+# 本機 SSL 異常時加 --insecure
+```
+
+- 來源：[data.gov.tw 14718](https://data.gov.tw/dataset/14718)
+- CI：`.github/workflows/monthly-tw-opendata.yml`（開 PR）
+
+### 備援：人事總處公告爬蟲
+
+```bash
+pip install -r scripts/requirements.txt
+python scripts/fetch_holidays.py -o data/holidays.json --merge
+```
 
 ## 技術規格
 
 - **CSS**: Tailwind CSS (grid / flex)
 - **Icons**: lucide-react
-- **Fonts**: Noto Sans TC（優先）、Inter
+- **Fonts**: Noto Sans TC
 - **SEO**: Metadata、Schema.org Dataset / Table JSON-LD
