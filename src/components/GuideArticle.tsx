@@ -168,7 +168,7 @@ export function GuideArticle({ guide }: { guide: GuidePageData }) {
 
       {guide.scenarios && guide.scenarios.length > 0 && (
         <section className="mb-10">
-          <h2 className="text-xl font-bold text-slate-900 mb-1">你是哪一種過年？</h2>
+          <h2 className="text-xl font-bold text-slate-900 mb-1">你打算怎麼過？</h2>
           <p className="text-sm text-slate-500 mb-4">對號入座就好，不用每段都讀。</p>
           <div className="space-y-4">
             {guide.scenarios.map((s) => (
