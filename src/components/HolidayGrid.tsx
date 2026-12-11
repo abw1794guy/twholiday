@@ -1,8 +1,9 @@
 'use client'
 
+import Link from 'next/link'
 import type { HolidayItem, MonthlyTravelTip } from '@/src/types/holiday'
 import { MONTH_NAMES } from '@/lib/calendar'
-import { AdNativeTravel } from './AdSense'
+import { getGuideForHolidayId } from '@/lib/getGuides'
 import { MonthCalendar } from './MonthCalendar'
 import { StrategyBadge } from './StrategyBadge'
 
@@ -36,6 +37,7 @@ function formatShortDate(start: string, end: string, isSingleDay: boolean) {
 
 /** 單一假期的請假攻略區塊 */
 function HolidayStrategyCard({ h }: { h: HolidayItem }) {
+  const guide = getGuideForHolidayId(h.id)
   return (
     <article className="rounded-lg border border-slate-200 bg-slate-50/80 p-4">
       <div className="flex flex-wrap items-center gap-2">
@@ -66,11 +68,13 @@ function HolidayStrategyCard({ h }: { h: HolidayItem }) {
       {h.makeUpWorkNote && (
         <p className="mt-2 text-sm text-slate-500 leading-relaxed">{h.makeUpWorkNote}</p>
       )}
-      {h.travel_suggestions?.length > 0 && (
-        <div className="mt-2">
-          <span className="text-sm font-medium text-slate-500">推薦：</span>
-          <span className="ml-1 text-sm text-slate-600">{h.travel_suggestions.join('、')}</span>
-        </div>
+      {guide && (
+        <Link
+          href={`/guides/${guide.slug}/`}
+          className="mt-3 inline-flex text-sm font-semibold text-rose-700 hover:underline"
+        >
+          閱讀完整請假攻略 →
+        </Link>
       )}
     </article>
   )
@@ -134,9 +138,6 @@ export function HolidayGrid({ year, holidays, monthlyTips }: HolidayGridProps) {
                       {monthHolidays.map((h) => (
                         <HolidayStrategyCard key={h.id} h={h} />
                       ))}
-                      {monthHolidays.some((h) => h.days >= 3) && (
-                        <AdNativeTravel />
-                      )}
                       {tip && (
                         <MonthTravelTips tip={tip} compact />
                       )}

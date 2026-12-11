@@ -1,6 +1,6 @@
+import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getAvailableYears, getHolidaysData } from '@/lib/getHolidays'
-import { AdBannerTop, AdSidebar } from '@/src/components/AdSense'
 import { HolidayPageContent } from '@/src/components/HolidayPageContent'
 import { HeroSection } from '@/src/components/HeroSection'
 import { SchemaOrgJsonLd } from '@/src/components/SchemaOrgJsonLd'
@@ -55,16 +55,17 @@ export default function YearPage({ params }: YearPageProps) {
     <>
       <SchemaOrgJsonLd data={data} />
       <div className="min-h-screen bg-slate-50 text-slate-900 overflow-x-hidden">
-        <AdBannerTop />
-
-        <div className="flex justify-center gap-4 lg:gap-6 px-2 sm:px-4">
-          <AdSidebar position="left" />
-          <main className="max-w-5xl w-full min-w-0 px-2 sm:px-6 py-8">
-            <HeroSection year={year} />
-            <HolidayPageContent data={data} initialYear={year} />
-          </main>
-          <AdSidebar position="right" />
-        </div>
+        <main className="max-w-5xl w-full min-w-0 mx-auto px-4 sm:px-6 py-8">
+          <p className="mb-4 text-sm">
+            <Link href="/guides/" className="text-rose-700 font-medium hover:underline">
+              連假請假攻略
+            </Link>
+            <span className="text-slate-400 mx-2">·</span>
+            <span className="text-slate-600">{year} 年完整行事曆</span>
+          </p>
+          <HeroSection year={year} />
+          <HolidayPageContent data={data} initialYear={year} />
+        </main>
       </div>
     </>
   )

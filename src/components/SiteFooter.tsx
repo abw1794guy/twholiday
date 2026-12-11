@@ -7,7 +7,10 @@ export function SiteFooter() {
         <p className="font-semibold text-slate-800">台灣國定假日 · 連假請假攻略</p>
         <nav className="flex flex-wrap gap-x-4 gap-y-2" aria-label="頁尾連結">
           <Link href="/" className="hover:text-slate-900 underline-offset-2 hover:underline">
-            行事曆首頁
+            首頁
+          </Link>
+          <Link href="/guides/" className="hover:text-slate-900 underline-offset-2 hover:underline">
+            連假攻略
           </Link>
           <Link href="/about/" className="hover:text-slate-900 underline-offset-2 hover:underline">
             關於本站

@@ -4,6 +4,12 @@
 
 前台僅呈現**今年＋明年**，資料以 [data.gov.tw 14718](https://data.gov.tw/dataset/14718) 為準；請假攻略僅供參考，實際放假以人事總處公告為準。
 
+站點以「連假決策」為主：`/` 決策首頁、`/guides` 請假攻略文、`/[year]` 行事曆查證。攻略文案可執行：
+
+```bash
+python scripts/generate_guides_editorial.py
+```
+
 ## 開發
 
 ```bash

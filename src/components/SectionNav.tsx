@@ -33,6 +33,12 @@ export function SectionNav() {
       >
         資料來源
       </a>
+      <a
+        href="/guides/"
+        className="inline-flex items-center rounded-lg bg-rose-50 px-3 py-1.5 text-base font-medium text-rose-800 hover:bg-rose-100 transition"
+      >
+        連假攻略
+      </a>
     </nav>
   )
 }

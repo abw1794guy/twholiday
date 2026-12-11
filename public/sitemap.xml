@@ -1,9 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://holiday.twtool.tw/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://holiday.twtool.tw/2026/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://holiday.twtool.tw/2027/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://holiday.twtool.tw/about/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://holiday.twtool.tw/privacy/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://holiday.twtool.tw/contact/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/2026/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://holiday.twtool.tw/2027/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://holiday.twtool.tw/about/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://holiday.twtool.tw/privacy/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://holiday.twtool.tw/contact/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2026-best-leave/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2026-yuandan/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2026-chunjie/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2026-228/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2026-qingming/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2026-laodong/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2026-duanwu/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2026-zhongqiu/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2026-guoqing/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2026-guangfu/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2026-xingxian/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2027-best-leave/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2027-yuandan/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2027-chunjie/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2027-228/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2027-qingming/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2027-laodong/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2027-duanwu/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2027-zhongqiu/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2027-jiaoshi/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2027-guoqing/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2027-guangfu/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://holiday.twtool.tw/guides/2027-xingxian/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
 </urlset>

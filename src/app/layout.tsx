@@ -71,8 +71,9 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="zh-TW">
+    <html lang="zh-TW" style={{ colorScheme: 'light' }}>
       <head>
+        <meta name="color-scheme" content="light" />
         <meta name="google-adsense-account" content="ca-pub-9393445902203358" />
         <script
           async
@@ -80,7 +81,10 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
       </head>
-      <body className={`${notoSansTC.variable} font-sans antialiased`}>
+      <body
+        className={`${notoSansTC.variable} font-sans antialiased bg-slate-50 text-slate-900`}
+        style={{ backgroundColor: '#f8fafc', color: '#0f172a' }}
+      >
         <GoogleAnalytics />
         <SiteHeader />
         {children}
