@@ -53,6 +53,60 @@ export function GuideArticle({ guide }: { guide: GuidePageData }) {
         </div>
       </section>
 
+      {guide.leaveOptions && guide.leaveOptions.length > 0 && (
+        <section className="mb-10">
+          <h2 className="text-xl font-bold text-slate-900 mb-3">請假方案比較</h2>
+          <div className="space-y-3">
+            {guide.leaveOptions.map((opt) => (
+              <div
+                key={opt.title}
+                className={`rounded-lg border p-4 ${
+                  opt.recommended
+                    ? 'border-emerald-300 bg-emerald-50'
+                    : 'border-slate-200 bg-white'
+                }`}
+              >
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <h3 className="font-semibold text-slate-900">
+                    {opt.title}
+                    {opt.recommended ? (
+                      <span className="ml-2 text-sm font-medium text-emerald-700">推薦</span>
+                    ) : null}
+                  </h3>
+                  <p className="text-sm text-slate-600">
+                    請 {opt.leaveDays} 天 → 休 {opt.restDays} 天
+                  </p>
+                </div>
+                <p className="mt-2 text-sm text-slate-700">
+                  請假日：{opt.leaveDates}
+                  <span className="mx-2 text-slate-300">|</span>
+                  實際連休：{opt.restDates}
+                </p>
+                <p className="mt-2 text-slate-700 leading-relaxed">{opt.summary}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {guide.scenarios && guide.scenarios.length > 0 && (
+        <section className="mb-10">
+          <h2 className="text-xl font-bold text-slate-900 mb-3">依情境怎麼選</h2>
+          <div className="space-y-6">
+            {guide.scenarios.map((s) => (
+              <div key={s.title}>
+                <h3 className="font-semibold text-slate-900 mb-2">{s.title}</h3>
+                <div className="space-y-2 text-slate-700 leading-relaxed">
+                  {s.body.map((p, i) => (
+                    <p key={i}>{p}</p>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       <section className="mb-10">
         <h2 className="text-xl font-bold text-slate-900 mb-3">注意事項</h2>
         <ul className="list-disc pl-5 space-y-2 text-slate-700 leading-relaxed">

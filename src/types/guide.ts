@@ -3,6 +3,23 @@ export interface GuideFaq {
   answer: string
 }
 
+/** 請假方案比較（旗艦攻略用） */
+export interface GuideLeaveOption {
+  title: string
+  leaveDays: number
+  restDays: number
+  leaveDates: string
+  restDates: string
+  summary: string
+  recommended?: boolean
+}
+
+/** 情境段落（返鄉／國內／休養等） */
+export interface GuideScenario {
+  title: string
+  body: string[]
+}
+
 /** 攻略文編輯層（日期仍以 holidays.json／Open Data 為準） */
 export interface GuideEditorial {
   slug: string
@@ -15,6 +32,10 @@ export interface GuideEditorial {
   isYearOverview?: boolean
   intro: string[]
   leaveDetail: string[]
+  /** 可選：請假方案表 */
+  leaveOptions?: GuideLeaveOption[]
+  /** 可選：情境攻略 */
+  scenarios?: GuideScenario[]
   notes: string[]
   faqs: GuideFaq[]
   /** 出遊方向短句（以台灣為主，出國僅配菜） */
